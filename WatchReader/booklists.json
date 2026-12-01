@@ -1,0 +1,516 @@
+{
+ "version": 3,
+ "lists": [
+  {
+   "id": "short-reads",
+   "title": "Short reads for the watch",
+   "description": "Complete stories and plays you can finish in an hour or two.",
+   "books": [
+    {
+     "gutenberg": 14522,
+     "title": "The Canterville Ghost",
+     "author": "Oscar Wilde",
+     "language": "en",
+     "words": 11700,
+     "minutes": 45,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 41,
+     "title": "The Legend of Sleepy Hollow",
+     "author": "Washington Irving",
+     "language": "en",
+     "words": 12200,
+     "minutes": 50
+    },
+    {
+     "gutenberg": 11231,
+     "title": "Bartleby, the Scrivener",
+     "author": "Herman Melville",
+     "language": "en",
+     "words": 14500,
+     "minutes": 60
+    },
+    {
+     "gutenberg": 2165,
+     "title": "The Lifted Veil",
+     "author": "George Eliot",
+     "language": "en",
+     "words": 17600,
+     "minutes": 70
+    },
+    {
+     "gutenberg": 1533,
+     "title": "Macbeth",
+     "author": "William Shakespeare",
+     "language": "en",
+     "words": 18500,
+     "minutes": 75
+    },
+    {
+     "gutenberg": 844,
+     "title": "The Importance of Being Earnest",
+     "author": "Oscar Wilde",
+     "language": "en",
+     "words": 20600,
+     "minutes": 85
+    },
+    {
+     "gutenberg": 208,
+     "title": "Daisy Miller",
+     "author": "Henry James",
+     "language": "en",
+     "words": 21300,
+     "minutes": 85,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 5200,
+     "title": "The Metamorphosis",
+     "author": "Franz Kafka",
+     "language": "en",
+     "words": 22000,
+     "minutes": 90
+    },
+    {
+     "gutenberg": 43,
+     "title": "The Strange Case of Dr Jekyll and Mr Hyde",
+     "author": "Robert Louis Stevenson",
+     "language": "en",
+     "words": 25700,
+     "minutes": 105
+    },
+    {
+     "gutenberg": 2542,
+     "title": "A Doll's House",
+     "author": "Henrik Ibsen",
+     "language": "en",
+     "words": 26800,
+     "minutes": 105
+    },
+    {
+     "gutenberg": 10007,
+     "title": "Carmilla",
+     "author": "J. Sheridan Le Fanu",
+     "language": "en",
+     "words": 28200,
+     "minutes": 115
+    },
+    {
+     "gutenberg": 46,
+     "title": "A Christmas Carol",
+     "author": "Charles Dickens",
+     "language": "en",
+     "words": 28600,
+     "minutes": 115
+    }
+   ]
+  },
+  {
+   "id": "bedtime",
+   "title": "Bedtime listening",
+   "description": "Calm, gentle books that sound lovely read aloud.",
+   "books": [
+    {
+     "gutenberg": 11757,
+     "title": "The Velveteen Rabbit",
+     "author": "Margery Williams",
+     "language": "en",
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 902,
+     "title": "The Happy Prince, and Other Tales",
+     "author": "Oscar Wilde",
+     "language": "en"
+    },
+    {
+     "gutenberg": 11,
+     "title": "Alice's Adventures in Wonderland",
+     "author": "Lewis Carroll",
+     "language": "en"
+    },
+    {
+     "gutenberg": 289,
+     "title": "The Wind in the Willows",
+     "author": "Kenneth Grahame",
+     "language": "en"
+    },
+    {
+     "gutenberg": 55,
+     "title": "The Wonderful Wizard of Oz",
+     "author": "L. Frank Baum",
+     "language": "en"
+    },
+    {
+     "gutenberg": 1448,
+     "title": "Heidi",
+     "author": "Johanna Spyri",
+     "language": "en",
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 1874,
+     "title": "The Railway Children",
+     "author": "E. Nesbit",
+     "language": "en",
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 45,
+     "title": "Anne of Green Gables",
+     "author": "L. M. Montgomery",
+     "language": "en"
+    },
+    {
+     "gutenberg": 514,
+     "title": "Little Women",
+     "author": "Louisa May Alcott",
+     "language": "en"
+    },
+    {
+     "gutenberg": 394,
+     "title": "Cranford",
+     "author": "Elizabeth Gaskell",
+     "language": "en"
+    },
+    {
+     "gutenberg": 308,
+     "title": "Three Men in a Boat",
+     "author": "Jerome K. Jerome",
+     "language": "en"
+    },
+    {
+     "gutenberg": 16389,
+     "title": "The Enchanted April",
+     "author": "Elizabeth von Arnim",
+     "language": "en"
+    }
+   ]
+  },
+  {
+   "id": "classics",
+   "title": "Classics everyone should read",
+   "description": "The great novels and plays worth reading at least once.",
+   "books": [
+    {
+     "gutenberg": 1727,
+     "title": "The Odyssey",
+     "author": "Homer",
+     "language": "en"
+    },
+    {
+     "gutenberg": 996,
+     "title": "Don Quixote",
+     "author": "Miguel de Cervantes",
+     "language": "en"
+    },
+    {
+     "gutenberg": 1524,
+     "title": "Hamlet",
+     "author": "William Shakespeare",
+     "language": "en"
+    },
+    {
+     "gutenberg": 1342,
+     "title": "Pride and Prejudice",
+     "author": "Jane Austen",
+     "language": "en"
+    },
+    {
+     "gutenberg": 1260,
+     "title": "Jane Eyre",
+     "author": "Charlotte Brontë",
+     "language": "en"
+    },
+    {
+     "gutenberg": 768,
+     "title": "Wuthering Heights",
+     "author": "Emily Brontë",
+     "language": "en"
+    },
+    {
+     "gutenberg": 2701,
+     "title": "Moby-Dick",
+     "author": "Herman Melville",
+     "language": "en"
+    },
+    {
+     "gutenberg": 1400,
+     "title": "Great Expectations",
+     "author": "Charles Dickens",
+     "language": "en"
+    },
+    {
+     "gutenberg": 2554,
+     "title": "Crime and Punishment",
+     "author": "Fyodor Dostoyevsky",
+     "language": "en"
+    },
+    {
+     "gutenberg": 1399,
+     "title": "Anna Karenina",
+     "author": "Leo Tolstoy",
+     "language": "en"
+    },
+    {
+     "gutenberg": 174,
+     "title": "The Picture of Dorian Gray",
+     "author": "Oscar Wilde",
+     "language": "en"
+    },
+    {
+     "gutenberg": 64317,
+     "title": "The Great Gatsby",
+     "author": "F. Scott Fitzgerald",
+     "language": "en"
+    }
+   ]
+  },
+  {
+   "id": "mysteries",
+   "title": "Mysteries and detectives",
+   "description": "Detectives, puzzles and dark secrets from the early days of crime fiction.",
+   "books": [
+    {
+     "gutenberg": 1661,
+     "title": "The Adventures of Sherlock Holmes",
+     "author": "Arthur Conan Doyle",
+     "language": "en"
+    },
+    {
+     "gutenberg": 6133,
+     "title": "Arsène Lupin, Gentleman-Burglar",
+     "author": "Maurice Leblanc",
+     "language": "en"
+    },
+    {
+     "gutenberg": 10556,
+     "title": "The Old Man in the Corner",
+     "author": "Baroness Orczy",
+     "language": "en",
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 204,
+     "title": "The Innocence of Father Brown",
+     "author": "G. K. Chesterton",
+     "language": "en"
+    },
+    {
+     "gutenberg": 583,
+     "title": "The Woman in White",
+     "author": "Wilkie Collins",
+     "language": "en"
+    },
+    {
+     "gutenberg": 8954,
+     "title": "Lady Audley's Secret",
+     "author": "Mary Elizabeth Braddon",
+     "language": "en",
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 155,
+     "title": "The Moonstone",
+     "author": "Wilkie Collins",
+     "language": "en"
+    },
+    {
+     "gutenberg": 4047,
+     "title": "The Leavenworth Case",
+     "author": "Anna Katharine Green",
+     "language": "en"
+    },
+    {
+     "gutenberg": 244,
+     "title": "A Study in Scarlet",
+     "author": "Arthur Conan Doyle",
+     "language": "en"
+    },
+    {
+     "gutenberg": 2852,
+     "title": "The Hound of the Baskervilles",
+     "author": "Arthur Conan Doyle",
+     "language": "en"
+    },
+    {
+     "gutenberg": 11128,
+     "title": "The Red Thumb Mark",
+     "author": "R. Austin Freeman",
+     "language": "en"
+    },
+    {
+     "gutenberg": 1685,
+     "title": "The Mystery of the Yellow Room",
+     "author": "Gaston Leroux",
+     "language": "en"
+    }
+   ]
+  },
+  {
+   "id": "sf-pioneers",
+   "title": "Science fiction pioneers",
+   "description": "The books that first imagined robots, time machines and trips to the Moon.",
+   "books": [
+    {
+     "gutenberg": 30123,
+     "title": "Micromegas",
+     "author": "Voltaire",
+     "language": "en",
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 84,
+     "title": "Frankenstein",
+     "author": "Mary Shelley",
+     "language": "en"
+    },
+    {
+     "gutenberg": 3748,
+     "title": "A Journey to the Centre of the Earth",
+     "author": "Jules Verne",
+     "language": "en"
+    },
+    {
+     "gutenberg": 83,
+     "title": "From the Earth to the Moon and Round the Moon",
+     "author": "Jules Verne",
+     "language": "en"
+    },
+    {
+     "gutenberg": 2488,
+     "title": "Twenty Thousand Leagues Under the Seas",
+     "author": "Jules Verne",
+     "language": "en",
+     "note": "tr. F. P. Walter"
+    },
+    {
+     "gutenberg": 1906,
+     "title": "Erewhon",
+     "author": "Samuel Butler",
+     "language": "en"
+    },
+    {
+     "gutenberg": 624,
+     "title": "Looking Backward",
+     "author": "Edward Bellamy",
+     "language": "en",
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 35,
+     "title": "The Time Machine",
+     "author": "H. G. Wells",
+     "language": "en"
+    },
+    {
+     "gutenberg": 5230,
+     "title": "The Invisible Man",
+     "author": "H. G. Wells",
+     "language": "en"
+    },
+    {
+     "gutenberg": 36,
+     "title": "The War of the Worlds",
+     "author": "H. G. Wells",
+     "language": "en"
+    },
+    {
+     "gutenberg": 62,
+     "title": "A Princess of Mars",
+     "author": "Edgar Rice Burroughs",
+     "language": "en"
+    },
+    {
+     "gutenberg": 59112,
+     "title": "R.U.R. (Rossum's Universal Robots)",
+     "author": "Karel Čapek",
+     "language": "en"
+    }
+   ]
+  },
+  {
+   "id": "hn-picks",
+   "title": "Recommended by programmers",
+   "description": "The free classics Hacker News commenters link to most often.",
+   "books": [
+    {
+     "gutenberg": 3300,
+     "title": "The Wealth of Nations",
+     "author": "Adam Smith",
+     "language": "en"
+    },
+    {
+     "gutenberg": 148,
+     "title": "The Autobiography of Benjamin Franklin",
+     "author": "Benjamin Franklin",
+     "language": "en"
+    },
+    {
+     "gutenberg": 24518,
+     "title": "Extraordinary Popular Delusions and the Madness of Crowds",
+     "author": "Charles Mackay",
+     "language": "en",
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 2680,
+     "title": "Meditations",
+     "author": "Marcus Aurelius",
+     "language": "en"
+    },
+    {
+     "gutenberg": 8581,
+     "title": "The Art of Money Getting",
+     "author": "P. T. Barnum",
+     "language": "en",
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 1232,
+     "title": "The Prince",
+     "author": "Niccolò Machiavelli",
+     "language": "en"
+    },
+    {
+     "gutenberg": 1497,
+     "title": "The Republic",
+     "author": "Plato",
+     "language": "en"
+    },
+    {
+     "gutenberg": 201,
+     "title": "Flatland",
+     "author": "Edwin A. Abbott",
+     "language": "en",
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 2600,
+     "title": "War and Peace",
+     "author": "Leo Tolstoy",
+     "language": "en"
+    },
+    {
+     "gutenberg": 37134,
+     "title": "The Elements of Style",
+     "author": "William Strunk Jr.",
+     "language": "en"
+    },
+    {
+     "gutenberg": 55308,
+     "title": "Progress and Poverty",
+     "author": "Henry George",
+     "language": "en"
+    },
+    {
+     "gutenberg": 33283,
+     "title": "Calculus Made Easy",
+     "author": "Silvanus P. Thompson",
+     "language": "en"
+    }
+   ]
+  }
+ ]
+}
