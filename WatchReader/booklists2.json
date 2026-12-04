@@ -1,0 +1,1969 @@
+{
+ "version": 4,
+ "lists": [
+  {
+   "id": "short-reads",
+   "title": "Short reads for the watch",
+   "description": "Complete stories and plays you can finish in an hour or two.",
+   "books": [
+    {
+     "gutenberg": 14522,
+     "title": "The Canterville Ghost",
+     "author": "Oscar Wilde",
+     "language": "en",
+     "words": 11700,
+     "minutes": 45,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 41,
+     "title": "The Legend of Sleepy Hollow",
+     "author": "Washington Irving",
+     "language": "en",
+     "words": 12200,
+     "minutes": 50
+    },
+    {
+     "gutenberg": 11231,
+     "title": "Bartleby, the Scrivener",
+     "author": "Herman Melville",
+     "language": "en",
+     "words": 14500,
+     "minutes": 60
+    },
+    {
+     "gutenberg": 2165,
+     "title": "The Lifted Veil",
+     "author": "George Eliot",
+     "language": "en",
+     "words": 17600,
+     "minutes": 70
+    },
+    {
+     "gutenberg": 1533,
+     "title": "Macbeth",
+     "author": "William Shakespeare",
+     "language": "en",
+     "words": 18500,
+     "minutes": 75
+    },
+    {
+     "gutenberg": 844,
+     "title": "The Importance of Being Earnest",
+     "author": "Oscar Wilde",
+     "language": "en",
+     "words": 20600,
+     "minutes": 85
+    },
+    {
+     "gutenberg": 208,
+     "title": "Daisy Miller",
+     "author": "Henry James",
+     "language": "en",
+     "words": 21300,
+     "minutes": 85,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 5200,
+     "title": "The Metamorphosis",
+     "author": "Franz Kafka",
+     "language": "en",
+     "words": 22000,
+     "minutes": 90
+    },
+    {
+     "gutenberg": 43,
+     "title": "The Strange Case of Dr Jekyll and Mr Hyde",
+     "author": "Robert Louis Stevenson",
+     "language": "en",
+     "words": 25700,
+     "minutes": 105
+    },
+    {
+     "gutenberg": 2542,
+     "title": "A Doll's House",
+     "author": "Henrik Ibsen",
+     "language": "en",
+     "words": 26800,
+     "minutes": 105
+    },
+    {
+     "gutenberg": 10007,
+     "title": "Carmilla",
+     "author": "J. Sheridan Le Fanu",
+     "language": "en",
+     "words": 28200,
+     "minutes": 115
+    },
+    {
+     "gutenberg": 46,
+     "title": "A Christmas Carol",
+     "author": "Charles Dickens",
+     "language": "en",
+     "words": 28600,
+     "minutes": 115
+    }
+   ]
+  },
+  {
+   "id": "bedtime",
+   "title": "Bedtime listening",
+   "description": "Calm, gentle books that sound lovely read aloud.",
+   "books": [
+    {
+     "gutenberg": 11757,
+     "title": "The Velveteen Rabbit",
+     "author": "Margery Williams",
+     "language": "en",
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 902,
+     "title": "The Happy Prince, and Other Tales",
+     "author": "Oscar Wilde",
+     "language": "en"
+    },
+    {
+     "gutenberg": 11,
+     "title": "Alice's Adventures in Wonderland",
+     "author": "Lewis Carroll",
+     "language": "en"
+    },
+    {
+     "gutenberg": 289,
+     "title": "The Wind in the Willows",
+     "author": "Kenneth Grahame",
+     "language": "en"
+    },
+    {
+     "gutenberg": 55,
+     "title": "The Wonderful Wizard of Oz",
+     "author": "L. Frank Baum",
+     "language": "en"
+    },
+    {
+     "gutenberg": 1448,
+     "title": "Heidi",
+     "author": "Johanna Spyri",
+     "language": "en",
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 1874,
+     "title": "The Railway Children",
+     "author": "E. Nesbit",
+     "language": "en",
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 45,
+     "title": "Anne of Green Gables",
+     "author": "L. M. Montgomery",
+     "language": "en"
+    },
+    {
+     "gutenberg": 514,
+     "title": "Little Women",
+     "author": "Louisa May Alcott",
+     "language": "en"
+    },
+    {
+     "gutenberg": 394,
+     "title": "Cranford",
+     "author": "Elizabeth Gaskell",
+     "language": "en"
+    },
+    {
+     "gutenberg": 308,
+     "title": "Three Men in a Boat",
+     "author": "Jerome K. Jerome",
+     "language": "en"
+    },
+    {
+     "gutenberg": 16389,
+     "title": "The Enchanted April",
+     "author": "Elizabeth von Arnim",
+     "language": "en"
+    }
+   ]
+  },
+  {
+   "id": "classics",
+   "title": "Classics everyone should read",
+   "description": "The great novels and plays worth reading at least once.",
+   "books": [
+    {
+     "gutenberg": 1727,
+     "title": "The Odyssey",
+     "author": "Homer",
+     "language": "en"
+    },
+    {
+     "gutenberg": 996,
+     "title": "Don Quixote",
+     "author": "Miguel de Cervantes",
+     "language": "en"
+    },
+    {
+     "gutenberg": 1524,
+     "title": "Hamlet",
+     "author": "William Shakespeare",
+     "language": "en"
+    },
+    {
+     "gutenberg": 1342,
+     "title": "Pride and Prejudice",
+     "author": "Jane Austen",
+     "language": "en"
+    },
+    {
+     "gutenberg": 1260,
+     "title": "Jane Eyre",
+     "author": "Charlotte Brontë",
+     "language": "en"
+    },
+    {
+     "gutenberg": 768,
+     "title": "Wuthering Heights",
+     "author": "Emily Brontë",
+     "language": "en"
+    },
+    {
+     "gutenberg": 2701,
+     "title": "Moby-Dick",
+     "author": "Herman Melville",
+     "language": "en"
+    },
+    {
+     "gutenberg": 1400,
+     "title": "Great Expectations",
+     "author": "Charles Dickens",
+     "language": "en"
+    },
+    {
+     "gutenberg": 2554,
+     "title": "Crime and Punishment",
+     "author": "Fyodor Dostoyevsky",
+     "language": "en"
+    },
+    {
+     "gutenberg": 1399,
+     "title": "Anna Karenina",
+     "author": "Leo Tolstoy",
+     "language": "en"
+    },
+    {
+     "gutenberg": 174,
+     "title": "The Picture of Dorian Gray",
+     "author": "Oscar Wilde",
+     "language": "en"
+    },
+    {
+     "gutenberg": 64317,
+     "title": "The Great Gatsby",
+     "author": "F. Scott Fitzgerald",
+     "language": "en"
+    }
+   ]
+  },
+  {
+   "id": "mysteries",
+   "title": "Mysteries and detectives",
+   "description": "Detectives, puzzles and dark secrets from the early days of crime fiction.",
+   "books": [
+    {
+     "gutenberg": 1661,
+     "title": "The Adventures of Sherlock Holmes",
+     "author": "Arthur Conan Doyle",
+     "language": "en"
+    },
+    {
+     "gutenberg": 6133,
+     "title": "Arsène Lupin, Gentleman-Burglar",
+     "author": "Maurice Leblanc",
+     "language": "en"
+    },
+    {
+     "gutenberg": 10556,
+     "title": "The Old Man in the Corner",
+     "author": "Baroness Orczy",
+     "language": "en",
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 204,
+     "title": "The Innocence of Father Brown",
+     "author": "G. K. Chesterton",
+     "language": "en"
+    },
+    {
+     "gutenberg": 583,
+     "title": "The Woman in White",
+     "author": "Wilkie Collins",
+     "language": "en"
+    },
+    {
+     "gutenberg": 8954,
+     "title": "Lady Audley's Secret",
+     "author": "Mary Elizabeth Braddon",
+     "language": "en",
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 155,
+     "title": "The Moonstone",
+     "author": "Wilkie Collins",
+     "language": "en"
+    },
+    {
+     "gutenberg": 4047,
+     "title": "The Leavenworth Case",
+     "author": "Anna Katharine Green",
+     "language": "en"
+    },
+    {
+     "gutenberg": 244,
+     "title": "A Study in Scarlet",
+     "author": "Arthur Conan Doyle",
+     "language": "en"
+    },
+    {
+     "gutenberg": 2852,
+     "title": "The Hound of the Baskervilles",
+     "author": "Arthur Conan Doyle",
+     "language": "en"
+    },
+    {
+     "gutenberg": 11128,
+     "title": "The Red Thumb Mark",
+     "author": "R. Austin Freeman",
+     "language": "en"
+    },
+    {
+     "gutenberg": 1685,
+     "title": "The Mystery of the Yellow Room",
+     "author": "Gaston Leroux",
+     "language": "en"
+    }
+   ]
+  },
+  {
+   "id": "sf-pioneers",
+   "title": "Science fiction pioneers",
+   "description": "The books that first imagined robots, time machines and trips to the Moon.",
+   "books": [
+    {
+     "gutenberg": 30123,
+     "title": "Micromegas",
+     "author": "Voltaire",
+     "language": "en",
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 84,
+     "title": "Frankenstein",
+     "author": "Mary Shelley",
+     "language": "en"
+    },
+    {
+     "gutenberg": 3748,
+     "title": "A Journey to the Centre of the Earth",
+     "author": "Jules Verne",
+     "language": "en"
+    },
+    {
+     "gutenberg": 83,
+     "title": "From the Earth to the Moon and Round the Moon",
+     "author": "Jules Verne",
+     "language": "en"
+    },
+    {
+     "gutenberg": 2488,
+     "title": "Twenty Thousand Leagues Under the Seas",
+     "author": "Jules Verne",
+     "language": "en",
+     "note": "tr. F. P. Walter"
+    },
+    {
+     "gutenberg": 1906,
+     "title": "Erewhon",
+     "author": "Samuel Butler",
+     "language": "en"
+    },
+    {
+     "gutenberg": 624,
+     "title": "Looking Backward",
+     "author": "Edward Bellamy",
+     "language": "en",
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 35,
+     "title": "The Time Machine",
+     "author": "H. G. Wells",
+     "language": "en"
+    },
+    {
+     "gutenberg": 5230,
+     "title": "The Invisible Man",
+     "author": "H. G. Wells",
+     "language": "en"
+    },
+    {
+     "gutenberg": 36,
+     "title": "The War of the Worlds",
+     "author": "H. G. Wells",
+     "language": "en"
+    },
+    {
+     "gutenberg": 62,
+     "title": "A Princess of Mars",
+     "author": "Edgar Rice Burroughs",
+     "language": "en"
+    },
+    {
+     "gutenberg": 59112,
+     "title": "R.U.R. (Rossum's Universal Robots)",
+     "author": "Karel Čapek",
+     "language": "en"
+    }
+   ]
+  },
+  {
+   "id": "hn-picks",
+   "title": "Recommended by programmers",
+   "description": "The free classics Hacker News commenters link to most often.",
+   "books": [
+    {
+     "gutenberg": 3300,
+     "title": "The Wealth of Nations",
+     "author": "Adam Smith",
+     "language": "en"
+    },
+    {
+     "gutenberg": 148,
+     "title": "The Autobiography of Benjamin Franklin",
+     "author": "Benjamin Franklin",
+     "language": "en"
+    },
+    {
+     "gutenberg": 24518,
+     "title": "Extraordinary Popular Delusions and the Madness of Crowds",
+     "author": "Charles Mackay",
+     "language": "en",
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 2680,
+     "title": "Meditations",
+     "author": "Marcus Aurelius",
+     "language": "en"
+    },
+    {
+     "gutenberg": 8581,
+     "title": "The Art of Money Getting",
+     "author": "P. T. Barnum",
+     "language": "en",
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 1232,
+     "title": "The Prince",
+     "author": "Niccolò Machiavelli",
+     "language": "en"
+    },
+    {
+     "gutenberg": 1497,
+     "title": "The Republic",
+     "author": "Plato",
+     "language": "en"
+    },
+    {
+     "gutenberg": 201,
+     "title": "Flatland",
+     "author": "Edwin A. Abbott",
+     "language": "en",
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 2600,
+     "title": "War and Peace",
+     "author": "Leo Tolstoy",
+     "language": "en"
+    },
+    {
+     "gutenberg": 37134,
+     "title": "The Elements of Style",
+     "author": "William Strunk Jr.",
+     "language": "en"
+    },
+    {
+     "gutenberg": 55308,
+     "title": "Progress and Poverty",
+     "author": "Henry George",
+     "language": "en"
+    },
+    {
+     "gutenberg": 33283,
+     "title": "Calculus Made Easy",
+     "author": "Silvanus P. Thompson",
+     "language": "en"
+    }
+   ]
+  },
+  {
+   "id": "zh-classic-novels",
+   "language": "zh",
+   "title": "四大名著与古典小说",
+   "description": "从《红楼梦》《西游记》到晚清小说，章回体里最值得一读的几部。",
+   "books": [
+    {
+     "gutenberg": 24264,
+     "title": "红楼梦",
+     "author": "曹雪芹",
+     "language": "zh",
+     "words": 724600,
+     "minutes": 2415,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 23962,
+     "title": "西游记",
+     "author": "吴承恩",
+     "language": "zh",
+     "words": 588700,
+     "minutes": 1960,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 23950,
+     "title": "三国志演义",
+     "author": "罗贯中",
+     "language": "zh",
+     "words": 484900,
+     "minutes": 1615,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 23863,
+     "title": "水浒传",
+     "author": "施耐庵",
+     "language": "zh",
+     "words": 437300,
+     "minutes": 1460,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 23910,
+     "title": "封神演义",
+     "author": "陆西星",
+     "language": "zh",
+     "words": 485200,
+     "minutes": 1615
+    },
+    {
+     "gutenberg": 24032,
+     "title": "儒林外史",
+     "author": "吴敬梓",
+     "language": "zh",
+     "words": 231900,
+     "minutes": 775,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 23818,
+     "title": "镜花缘",
+     "author": "李汝珍",
+     "language": "zh",
+     "words": 337600,
+     "minutes": 1125,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 23850,
+     "title": "老残游记",
+     "author": "刘鹗",
+     "language": "zh",
+     "words": 91500,
+     "minutes": 305,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 25376,
+     "title": "三侠五义",
+     "author": "石玉昆",
+     "language": "zh",
+     "words": 424500,
+     "minutes": 1415,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 25327,
+     "title": "儿女英雄传",
+     "author": "文康",
+     "language": "zh",
+     "words": 471900,
+     "minutes": 1575,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 23835,
+     "title": "隋唐演义",
+     "author": "褚人获",
+     "language": "zh",
+     "words": 521300,
+     "minutes": 1740,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 24138,
+     "title": "官场现形记",
+     "author": "李伯元",
+     "language": "zh",
+     "words": 559100,
+     "minutes": 1865,
+     "cover": "drawn"
+    }
+   ]
+  },
+  {
+   "id": "zh-poetry",
+   "language": "zh",
+   "title": "历代诗词",
+   "description": "从《诗经》到纳兰词，几行就能读完，正适合在手腕上读。",
+   "books": [
+    {
+     "gutenberg": 52323,
+     "title": "唐诗三百首",
+     "author": "蘅塘退士",
+     "language": "zh",
+     "words": 22500,
+     "minutes": 75,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 23873,
+     "title": "诗经",
+     "author": "佚名",
+     "language": "zh",
+     "words": 30600,
+     "minutes": 100,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 24169,
+     "title": "李太白集",
+     "author": "李白",
+     "language": "zh",
+     "words": 151100,
+     "minutes": 505,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 24028,
+     "title": "东坡乐府",
+     "author": "苏轼",
+     "language": "zh",
+     "words": 37700,
+     "minutes": 125,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 25367,
+     "title": "漱玉词",
+     "author": "李清照",
+     "language": "zh",
+     "words": 3100,
+     "minutes": 10,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 24733,
+     "title": "辛弃疾词选",
+     "author": "辛弃疾",
+     "language": "zh",
+     "words": 8200,
+     "minutes": 25,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 25194,
+     "title": "饮水词集",
+     "author": "纳兰性德",
+     "language": "zh",
+     "words": 7300,
+     "minutes": 25,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 43009,
+     "title": "古诗十九首",
+     "author": "萧统",
+     "language": "zh",
+     "words": 1500,
+     "minutes": 5,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 25352,
+     "title": "长恨歌",
+     "author": "白居易",
+     "language": "zh",
+     "words": 846,
+     "minutes": 5,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 24316,
+     "title": "花间集",
+     "author": "赵崇祚",
+     "language": "zh",
+     "words": 26700,
+     "minutes": 90,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 25247,
+     "title": "李义山诗集",
+     "author": "李商隐",
+     "language": "zh",
+     "words": 36000,
+     "minutes": 120,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 24112,
+     "title": "人间词话",
+     "author": "王国维",
+     "language": "zh",
+     "words": 10700,
+     "minutes": 35,
+     "cover": "drawn"
+    }
+   ]
+  },
+  {
+   "id": "zh-notes-and-tales",
+   "language": "zh",
+   "title": "笔记小说与短篇",
+   "description": "志怪、轶事、话本与随笔，一则只要几分钟。",
+   "books": [
+    {
+     "gutenberg": 51828,
+     "title": "聊斋志异",
+     "author": "蒲松龄",
+     "language": "zh",
+     "words": 381400,
+     "minutes": 1270,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 24047,
+     "title": "世说新语",
+     "author": "刘义庆",
+     "language": "zh",
+     "words": 62000,
+     "minutes": 205,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 25192,
+     "title": "浮生六记",
+     "author": "沈复",
+     "language": "zh",
+     "words": 29700,
+     "minutes": 100,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 25362,
+     "title": "搜神记",
+     "author": "干宝",
+     "language": "zh",
+     "words": 57800,
+     "minutes": 195,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 23817,
+     "title": "阅微草堂笔记",
+     "author": "纪昀",
+     "language": "zh",
+     "words": 307700,
+     "minutes": 1025,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 25288,
+     "title": "山海经",
+     "author": "佚名",
+     "language": "zh",
+     "words": 31900,
+     "minutes": 105,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 25245,
+     "title": "子不语",
+     "author": "袁枚",
+     "language": "zh",
+     "words": 218100,
+     "minutes": 725,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 25401,
+     "title": "陶庵梦忆",
+     "author": "张岱",
+     "language": "zh",
+     "words": 29300,
+     "minutes": 100,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 24141,
+     "title": "警世通言",
+     "author": "冯梦龙",
+     "language": "zh",
+     "words": 311900,
+     "minutes": 1040,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 25381,
+     "title": "幽梦影",
+     "author": "张潮",
+     "language": "zh",
+     "words": 8800,
+     "minutes": 30,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 24114,
+     "title": "东坡志林",
+     "author": "苏轼",
+     "language": "zh",
+     "words": 38800,
+     "minutes": 130,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 25328,
+     "title": "豆棚闲话",
+     "author": "艾衲居士",
+     "language": "zh",
+     "words": 74400,
+     "minutes": 250,
+     "cover": "drawn"
+    }
+   ]
+  },
+  {
+   "id": "de-klassiker",
+   "language": "de",
+   "title": "Große Klassiker",
+   "description": "Die Romane und Dramen, die man mindestens einmal gelesen haben sollte.",
+   "books": [
+    {
+     "gutenberg": 2229,
+     "title": "Faust: Der Tragödie erster Teil",
+     "author": "Johann Wolfgang von Goethe",
+     "language": "de",
+     "words": 30700,
+     "minutes": 125,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 34811,
+     "title": "Buddenbrooks",
+     "author": "Thomas Mann",
+     "language": "de",
+     "words": 234600,
+     "minutes": 940
+    },
+    {
+     "gutenberg": 69327,
+     "title": "Der Prozess",
+     "author": "Franz Kafka",
+     "language": "de",
+     "words": 74000,
+     "minutes": 295
+    },
+    {
+     "gutenberg": 5323,
+     "title": "Effi Briest",
+     "author": "Theodor Fontane",
+     "language": "de",
+     "words": 95900,
+     "minutes": 385,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 47804,
+     "title": "Die Räuber",
+     "author": "Friedrich Schiller",
+     "language": "de",
+     "words": 46200,
+     "minutes": 185
+    },
+    {
+     "gutenberg": 75802,
+     "title": "Der Steppenwolf",
+     "author": "Hermann Hesse",
+     "language": "de",
+     "words": 67600,
+     "minutes": 270
+    },
+    {
+     "gutenberg": 2499,
+     "title": "Siddhartha",
+     "author": "Hermann Hesse",
+     "language": "de",
+     "words": 34400,
+     "minutes": 135,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 77182,
+     "title": "Wilhelm Tell",
+     "author": "Friedrich Schiller",
+     "language": "de",
+     "words": 28700,
+     "minutes": 115
+    },
+    {
+     "gutenberg": 2403,
+     "title": "Die Wahlverwandtschaften",
+     "author": "Johann Wolfgang von Goethe",
+     "language": "de",
+     "words": 79200,
+     "minutes": 315
+    },
+    {
+     "gutenberg": 9186,
+     "title": "Nathan der Weise",
+     "author": "Gotthold Ephraim Lessing",
+     "language": "de",
+     "words": 29300,
+     "minutes": 115,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 6647,
+     "title": "Der zerbrochene Krug",
+     "author": "Heinrich von Kleist",
+     "language": "de",
+     "words": 16400,
+     "minutes": 65,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 5322,
+     "title": "Woyzeck",
+     "author": "Georg Büchner",
+     "language": "de",
+     "words": 6500,
+     "minutes": 25,
+     "cover": "drawn"
+    }
+   ]
+  },
+  {
+   "id": "de-novellen",
+   "language": "de",
+   "title": "Novellen für einen Abend",
+   "description": "Kurze Meisterwerke, die man in ein, zwei Stunden durchliest.",
+   "books": [
+    {
+     "gutenberg": 22367,
+     "title": "Die Verwandlung",
+     "author": "Franz Kafka",
+     "language": "de",
+     "words": 19300,
+     "minutes": 75
+    },
+    {
+     "gutenberg": 74008,
+     "title": "Der Schimmelreiter",
+     "author": "Theodor Storm",
+     "language": "de",
+     "words": 38200,
+     "minutes": 155
+    },
+    {
+     "gutenberg": 12108,
+     "title": "Der Tod in Venedig",
+     "author": "Thomas Mann",
+     "language": "de",
+     "words": 25000,
+     "minutes": 100,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 35312,
+     "title": "Aus dem Leben eines Taugenichts",
+     "author": "Joseph von Eichendorff",
+     "language": "de",
+     "words": 31600,
+     "minutes": 125
+    },
+    {
+     "gutenberg": 6651,
+     "title": "Immensee",
+     "author": "Theodor Storm",
+     "language": "de",
+     "words": 9700,
+     "minutes": 40
+    },
+    {
+     "gutenberg": 45798,
+     "title": "Die Judenbuche",
+     "author": "Annette von Droste-Hülshoff",
+     "language": "de",
+     "words": 16600,
+     "minutes": 65
+    },
+    {
+     "gutenberg": 31538,
+     "title": "Peter Schlemihls wundersame Geschichte",
+     "author": "Adelbert von Chamisso",
+     "language": "de",
+     "words": 21900,
+     "minutes": 90,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 17362,
+     "title": "Der goldene Topf",
+     "author": "E. T. A. Hoffmann",
+     "language": "de",
+     "words": 29900,
+     "minutes": 120,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 21593,
+     "title": "Das Urteil",
+     "author": "Franz Kafka",
+     "language": "de",
+     "words": 4100,
+     "minutes": 15
+    },
+    {
+     "gutenberg": 23313,
+     "title": "Tonio Kröger",
+     "author": "Thomas Mann",
+     "language": "de",
+     "words": 21500,
+     "minutes": 85,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 7503,
+     "title": "Mozart auf der Reise nach Prag",
+     "author": "Eduard Mörike",
+     "language": "de",
+     "words": 20000,
+     "minutes": 80,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 29376,
+     "title": "Bahnwärter Thiel",
+     "author": "Gerhart Hauptmann",
+     "language": "de",
+     "words": 16100,
+     "minutes": 65,
+     "cover": "drawn"
+    }
+   ]
+  },
+  {
+   "id": "de-maerchen",
+   "language": "de",
+   "title": "Märchen und Kinderbücher",
+   "description": "Grimm, Hauff und Bechstein, dazu Heidi, Maja und der Struwwelpeter.",
+   "books": [
+    {
+     "gutenberg": 77905,
+     "title": "Deutsche Märchen",
+     "author": "Jacob und Wilhelm Grimm",
+     "language": "de",
+     "words": 89400,
+     "minutes": 360
+    },
+    {
+     "gutenberg": 63465,
+     "title": "Ludwig Bechsteins Märchenbuch",
+     "author": "Ludwig Bechstein",
+     "language": "de",
+     "words": 109600,
+     "minutes": 440
+    },
+    {
+     "gutenberg": 24571,
+     "title": "Der Struwwelpeter",
+     "author": "Heinrich Hoffmann",
+     "language": "de",
+     "words": 3100,
+     "minutes": 10
+    },
+    {
+     "gutenberg": 6638,
+     "title": "Märchen-Almanach auf das Jahr 1826",
+     "author": "Wilhelm Hauff",
+     "language": "de",
+     "words": 41400,
+     "minutes": 165,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 7500,
+     "title": "Heidis Lehr- und Wanderjahre",
+     "author": "Johanna Spyri",
+     "language": "de",
+     "words": 51300,
+     "minutes": 205,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 21021,
+     "title": "Die Biene Maja und ihre Abenteuer",
+     "author": "Waldemar Bonsels",
+     "language": "de",
+     "words": 36800,
+     "minutes": 145,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 37940,
+     "title": "Rübezahl",
+     "author": "Rosalie Koch",
+     "language": "de",
+     "words": 47900,
+     "minutes": 190
+    },
+    {
+     "gutenberg": 19163,
+     "title": "Märchen für Kinder",
+     "author": "Hans Christian Andersen",
+     "language": "de",
+     "words": 56600,
+     "minutes": 225
+    },
+    {
+     "gutenberg": 17161,
+     "title": "Max und Moritz",
+     "author": "Wilhelm Busch",
+     "language": "de",
+     "words": 2700,
+     "minutes": 10,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 31204,
+     "title": "Peterchens Mondfahrt",
+     "author": "Gerdt von Bassewitz",
+     "language": "de",
+     "words": 18500,
+     "minutes": 75,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 32034,
+     "title": "König Nußknacker und der arme Reinhold",
+     "author": "Heinrich Hoffmann",
+     "language": "de",
+     "words": 3900,
+     "minutes": 15
+    },
+    {
+     "gutenberg": 48464,
+     "title": "Das Stuttgarter Hutzelmännlein",
+     "author": "Eduard Mörike",
+     "language": "de",
+     "words": 33000,
+     "minutes": 130
+    }
+   ]
+  },
+  {
+   "id": "fr-classiques",
+   "language": "fr",
+   "title": "Les grands classiques",
+   "description": "Les romans et les pièces qu'il faut avoir lus au moins une fois.",
+   "books": [
+    {
+     "gutenberg": 17489,
+     "title": "Les Misérables, tome I : Fantine",
+     "author": "Victor Hugo",
+     "language": "fr",
+     "words": 110100,
+     "minutes": 440,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 14155,
+     "title": "Madame Bovary",
+     "author": "Gustave Flaubert",
+     "language": "fr",
+     "words": 112500,
+     "minutes": 450,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 19657,
+     "title": "Notre-Dame de Paris",
+     "author": "Victor Hugo",
+     "language": "fr",
+     "words": 172400,
+     "minutes": 690,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 798,
+     "title": "Le Rouge et le Noir",
+     "author": "Stendhal",
+     "language": "fr",
+     "words": 171900,
+     "minutes": 690,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 2650,
+     "title": "Du côté de chez Swann",
+     "author": "Marcel Proust",
+     "language": "fr",
+     "words": 166200,
+     "minutes": 665,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 5711,
+     "title": "Germinal",
+     "author": "Émile Zola",
+     "language": "fr",
+     "words": 164600,
+     "minutes": 660,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 4650,
+     "title": "Candide, ou l'Optimisme",
+     "author": "Voltaire",
+     "language": "fr",
+     "words": 34100,
+     "minutes": 135,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 5781,
+     "title": "Le Grand Meaulnes",
+     "author": "Alain-Fournier",
+     "language": "fr",
+     "words": 64300,
+     "minutes": 255
+    },
+    {
+     "gutenberg": 796,
+     "title": "La Chartreuse de Parme",
+     "author": "Stendhal",
+     "language": "fr",
+     "words": 181500,
+     "minutes": 725
+    },
+    {
+     "gutenberg": 1256,
+     "title": "Cyrano de Bergerac",
+     "author": "Edmond Rostand",
+     "language": "fr",
+     "words": 37900,
+     "minutes": 150,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 11049,
+     "title": "Eugénie Grandet",
+     "author": "Honoré de Balzac",
+     "language": "fr",
+     "words": 63200,
+     "minutes": 255,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 2419,
+     "title": "La Dame aux camélias",
+     "author": "Alexandre Dumas fils",
+     "language": "fr",
+     "words": 63600,
+     "minutes": 255,
+     "cover": "drawn"
+    }
+   ]
+  },
+  {
+   "id": "fr-aventures",
+   "language": "fr",
+   "title": "Aventures et mystères",
+   "description": "Voyages extraordinaires, mousquetaires et gentlemen-cambrioleurs.",
+   "books": [
+    {
+     "gutenberg": 13951,
+     "title": "Les Trois Mousquetaires",
+     "author": "Alexandre Dumas",
+     "language": "fr",
+     "words": 225200,
+     "minutes": 900
+    },
+    {
+     "gutenberg": 17989,
+     "title": "Le Comte de Monte-Cristo, tome I",
+     "author": "Alexandre Dumas",
+     "language": "fr",
+     "words": 121600,
+     "minutes": 485,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 46541,
+     "title": "Le Tour du monde en quatre-vingts jours",
+     "author": "Jules Verne",
+     "language": "fr",
+     "words": 68000,
+     "minutes": 270
+    },
+    {
+     "gutenberg": 54873,
+     "title": "Vingt mille lieues sous les mers",
+     "author": "Jules Verne",
+     "language": "fr",
+     "words": 140300,
+     "minutes": 560
+    },
+    {
+     "gutenberg": 62215,
+     "title": "Le Fantôme de l'Opéra",
+     "author": "Gaston Leroux",
+     "language": "fr",
+     "words": 100900,
+     "minutes": 405
+    },
+    {
+     "gutenberg": 14287,
+     "title": "L'Île mystérieuse",
+     "author": "Jules Verne",
+     "language": "fr",
+     "words": 196300,
+     "minutes": 785
+    },
+    {
+     "gutenberg": 32854,
+     "title": "Arsène Lupin, gentleman-cambrioleur",
+     "author": "Maurice Leblanc",
+     "language": "fr",
+     "words": 54500,
+     "minutes": 220,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 4791,
+     "title": "Voyage au centre de la Terre",
+     "author": "Jules Verne",
+     "language": "fr",
+     "words": 67000,
+     "minutes": 270,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 13765,
+     "title": "Le Mystère de la chambre jaune",
+     "author": "Gaston Leroux",
+     "language": "fr",
+     "words": 82800,
+     "minutes": 330,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 7442,
+     "title": "Michel Strogoff",
+     "author": "Jules Verne",
+     "language": "fr",
+     "words": 102400,
+     "minutes": 410,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 60746,
+     "title": "Le Capitaine Fracasse",
+     "author": "Théophile Gautier",
+     "language": "fr",
+     "words": 187400,
+     "minutes": 750
+    },
+    {
+     "gutenberg": 16239,
+     "title": "Colomba",
+     "author": "Prosper Mérimée",
+     "language": "fr",
+     "words": 46300,
+     "minutes": 185,
+     "cover": "drawn"
+    }
+   ]
+  },
+  {
+   "id": "fr-contes",
+   "language": "fr",
+   "title": "Contes et nouvelles",
+   "description": "Fables, contes et nouvelles à lire d'une traite.",
+   "books": [
+    {
+     "gutenberg": 56327,
+     "title": "Fables",
+     "author": "Jean de La Fontaine",
+     "language": "fr",
+     "words": 80800,
+     "minutes": 325
+    },
+    {
+     "gutenberg": 36780,
+     "title": "Lettres de mon moulin",
+     "author": "Alphonse Daudet",
+     "language": "fr",
+     "words": 49100,
+     "minutes": 195
+    },
+    {
+     "gutenberg": 10775,
+     "title": "Le Horla",
+     "author": "Guy de Maupassant",
+     "language": "fr",
+     "words": 41300,
+     "minutes": 165,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 10746,
+     "title": "Boule de suif",
+     "author": "Guy de Maupassant",
+     "language": "fr",
+     "words": 36100,
+     "minutes": 145,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 4649,
+     "title": "Micromégas",
+     "author": "Voltaire",
+     "language": "fr",
+     "words": 7700,
+     "minutes": 30
+    },
+    {
+     "gutenberg": 12065,
+     "title": "Trois contes",
+     "author": "Gustave Flaubert",
+     "language": "fr",
+     "words": 29700,
+     "minutes": 120,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 15058,
+     "title": "Les Malheurs de Sophie",
+     "author": "Comtesse de Ségur",
+     "language": "fr",
+     "words": 33100,
+     "minutes": 135,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 6838,
+     "title": "Le Dernier Jour d'un condamné",
+     "author": "Victor Hugo",
+     "language": "fr",
+     "words": 35200,
+     "minutes": 140,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 4559,
+     "title": "Poil de carotte",
+     "author": "Jules Renard",
+     "language": "fr",
+     "words": 33100,
+     "minutes": 130,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 16240,
+     "title": "La Vénus d'Ille",
+     "author": "Prosper Mérimée",
+     "language": "fr",
+     "words": 10400,
+     "minutes": 40,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 14790,
+     "title": "Contes du jour et de la nuit",
+     "author": "Guy de Maupassant",
+     "language": "fr",
+     "words": 41000,
+     "minutes": 165,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 4647,
+     "title": "Zadig, ou la Destinée",
+     "author": "Voltaire",
+     "language": "fr",
+     "words": 27200,
+     "minutes": 110,
+     "cover": "drawn"
+    }
+   ]
+  },
+  {
+   "id": "es-clasicos",
+   "language": "es",
+   "title": "Grandes clásicos españoles",
+   "description": "Del conde Lucanor al Quijote: las obras que fundaron la literatura en español.",
+   "books": [
+    {
+     "gutenberg": 2000,
+     "title": "Don Quijote",
+     "author": "Miguel de Cervantes Saavedra",
+     "language": "es",
+     "words": 386600,
+     "minutes": 1545
+    },
+    {
+     "gutenberg": 320,
+     "title": "Lazarillo de Tormes",
+     "author": "Anónimo",
+     "language": "es",
+     "words": 20100,
+     "minutes": 80,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 61202,
+     "title": "Novelas ejemplares",
+     "author": "Miguel de Cervantes Saavedra",
+     "language": "es",
+     "words": 188500,
+     "minutes": 755
+    },
+    {
+     "gutenberg": 60198,
+     "title": "Fuente Ovejuna",
+     "author": "Lope de Vega",
+     "language": "es",
+     "words": 14300,
+     "minutes": 55
+    },
+    {
+     "gutenberg": 65738,
+     "title": "El conde Lucanor",
+     "author": "Don Juan Manuel",
+     "language": "es",
+     "words": 83500,
+     "minutes": 335
+    },
+    {
+     "gutenberg": 54436,
+     "title": "Teatro selecto, tomo I",
+     "author": "Pedro Calderón de la Barca",
+     "language": "es",
+     "words": 81900,
+     "minutes": 330
+    },
+    {
+     "gutenberg": 57648,
+     "title": "Romancero selecto del Cid",
+     "author": "Anónimo",
+     "language": "es",
+     "words": 35700,
+     "minutes": 145
+    },
+    {
+     "gutenberg": 32315,
+     "title": "Historia de la vida del Buscón",
+     "author": "Francisco de Quevedo",
+     "language": "es",
+     "words": 43100,
+     "minutes": 170,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 57590,
+     "title": "La verdad sospechosa",
+     "author": "Juan Ruiz de Alarcón",
+     "language": "es",
+     "words": 20500,
+     "minutes": 80
+    },
+    {
+     "gutenberg": 16625,
+     "title": "Libro de buen amor",
+     "author": "Juan Ruiz, Arcipreste de Hita",
+     "language": "es",
+     "words": 167800,
+     "minutes": 670,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 65999,
+     "title": "Los sueños, tomo I",
+     "author": "Francisco de Quevedo",
+     "language": "es",
+     "words": 72500,
+     "minutes": 290
+    },
+    {
+     "gutenberg": 64465,
+     "title": "Novelas ejemplares y amorosas",
+     "author": "María de Zayas y Sotomayor",
+     "language": "es",
+     "words": 239700,
+     "minutes": 960
+    }
+   ]
+  },
+  {
+   "id": "es-novelas",
+   "language": "es",
+   "title": "Grandes novelas españolas",
+   "description": "De Galdós y Clarín a Baroja y Unamuno, la gran novela de los siglos XIX y XX.",
+   "books": [
+    {
+     "gutenberg": 17013,
+     "title": "Fortunata y Jacinta",
+     "author": "Benito Pérez Galdós",
+     "language": "es",
+     "words": 393100,
+     "minutes": 1570,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 17073,
+     "title": "La Regenta",
+     "author": "Leopoldo Alas, Clarín",
+     "language": "es",
+     "words": 306500,
+     "minutes": 1225,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 17340,
+     "title": "Marianela",
+     "author": "Benito Pérez Galdós",
+     "language": "es",
+     "words": 50500,
+     "minutes": 200
+    },
+    {
+     "gutenberg": 49836,
+     "title": "Niebla",
+     "author": "Miguel de Unamuno",
+     "language": "es",
+     "words": 57000,
+     "minutes": 230
+    },
+    {
+     "gutenberg": 18005,
+     "title": "Los pazos de Ulloa",
+     "author": "Emilia Pardo Bazán",
+     "language": "es",
+     "words": 83400,
+     "minutes": 335,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 60464,
+     "title": "El árbol de la ciencia",
+     "author": "Pío Baroja",
+     "language": "es",
+     "words": 62900,
+     "minutes": 250
+    },
+    {
+     "gutenberg": 17223,
+     "title": "Pepita Jiménez",
+     "author": "Juan Valera",
+     "language": "es",
+     "words": 56800,
+     "minutes": 225,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 57781,
+     "title": "Cañas y barro",
+     "author": "Vicente Blasco Ibáñez",
+     "language": "es",
+     "words": 75400,
+     "minutes": 300
+    },
+    {
+     "gutenberg": 44512,
+     "title": "Abel Sánchez",
+     "author": "Miguel de Unamuno",
+     "language": "es",
+     "words": 29200,
+     "minutes": 115
+    },
+    {
+     "gutenberg": 21831,
+     "title": "Misericordia",
+     "author": "Benito Pérez Galdós",
+     "language": "es",
+     "words": 83600,
+     "minutes": 335,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 26983,
+     "title": "Sangre y arena",
+     "author": "Vicente Blasco Ibáñez",
+     "language": "es",
+     "words": 111400,
+     "minutes": 445,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 42440,
+     "title": "Sonata de primavera",
+     "author": "Ramón del Valle-Inclán",
+     "language": "es",
+     "words": 19300,
+     "minutes": 75
+    }
+   ]
+  },
+  {
+   "id": "es-cuentos",
+   "language": "es",
+   "title": "Cuentos, leyendas y poesía",
+   "description": "Relatos breves y versos de España y América para leer en un rato.",
+   "books": [
+    {
+     "gutenberg": 39209,
+     "title": "Platero y yo",
+     "author": "Juan Ramón Jiménez",
+     "language": "es",
+     "words": 12200,
+     "minutes": 50,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 53552,
+     "title": "Obras escogidas",
+     "author": "Gustavo Adolfo Bécquer",
+     "language": "es",
+     "words": 94700,
+     "minutes": 380
+    },
+    {
+     "gutenberg": 52894,
+     "title": "Azul...",
+     "author": "Rubén Darío",
+     "language": "es",
+     "words": 32300,
+     "minutes": 130
+    },
+    {
+     "gutenberg": 72665,
+     "title": "Romancero gitano",
+     "author": "Federico García Lorca",
+     "language": "es",
+     "words": 5400,
+     "minutes": 20
+    },
+    {
+     "gutenberg": 13507,
+     "title": "Cuentos de amor de locura y de muerte",
+     "author": "Horacio Quiroga",
+     "language": "es",
+     "words": 49400,
+     "minutes": 195,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 77298,
+     "title": "Las mejores tradiciones peruanas",
+     "author": "Ricardo Palma",
+     "language": "es",
+     "words": 89000,
+     "minutes": 355
+    },
+    {
+     "gutenberg": 55206,
+     "title": "Fábulas",
+     "author": "Félix María Samaniego",
+     "language": "es",
+     "words": 44600,
+     "minutes": 180
+    },
+    {
+     "gutenberg": 14765,
+     "title": "El gaucho Martín Fierro",
+     "author": "José Hernández",
+     "language": "es",
+     "words": 12500,
+     "minutes": 50,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 68525,
+     "title": "Poesías completas",
+     "author": "Antonio Machado",
+     "language": "es",
+     "words": 30700,
+     "minutes": 125
+    },
+    {
+     "gutenberg": 36558,
+     "title": "Ratón Pérez",
+     "author": "Luis Coloma",
+     "language": "es",
+     "words": 4300,
+     "minutes": 15
+    },
+    {
+     "gutenberg": 55514,
+     "title": "Cuentos de amor",
+     "author": "Emilia Pardo Bazán",
+     "language": "es",
+     "words": 63600,
+     "minutes": 255
+    },
+    {
+     "gutenberg": 19898,
+     "title": "La Edad de Oro",
+     "author": "José Martí",
+     "language": "es",
+     "words": 66600,
+     "minutes": 265,
+     "cover": "drawn"
+    }
+   ]
+  },
+  {
+   "id": "ja-meiji-taisho",
+   "language": "ja",
+   "title": "明治・大正の名作",
+   "description": "芥川、谷崎、荷風、武者小路。近代日本の小説と詩を少しずつ。",
+   "books": [
+    {
+     "gutenberg": 1982,
+     "title": "羅生門",
+     "author": "芥川龍之介",
+     "language": "ja",
+     "words": 5100,
+     "minutes": 15,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 33307,
+     "title": "友情",
+     "author": "武者小路実篤",
+     "language": "ja",
+     "words": 60500,
+     "minutes": 150,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 31757,
+     "title": "お目出たき人",
+     "author": "武者小路実篤",
+     "language": "ja",
+     "words": 47900,
+     "minutes": 120
+    },
+    {
+     "gutenberg": 31617,
+     "title": "刺靑",
+     "author": "谷崎潤一郞",
+     "language": "ja",
+     "words": 75900,
+     "minutes": 190,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 34636,
+     "title": "腕くらべ",
+     "author": "永井荷風",
+     "language": "ja",
+     "words": 88900,
+     "minutes": 220,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 35327,
+     "title": "あめりか物語",
+     "author": "永井荷風",
+     "language": "ja",
+     "words": 130500,
+     "minutes": 325,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 34084,
+     "title": "法螺男爵旅土産",
+     "author": "佐々木邦",
+     "language": "ja",
+     "words": 18800,
+     "minutes": 45
+    },
+    {
+     "gutenberg": 32941,
+     "title": "何處へ",
+     "author": "正宗白鳥",
+     "language": "ja",
+     "words": 126500,
+     "minutes": 315,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 36459,
+     "title": "羹",
+     "author": "谷崎潤一郞",
+     "language": "ja",
+     "words": 96900,
+     "minutes": 240,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 37605,
+     "title": "惡魔",
+     "author": "谷崎潤一郞",
+     "language": "ja",
+     "words": 14200,
+     "minutes": 35,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 38697,
+     "title": "殉情詩集",
+     "author": "佐藤春夫",
+     "language": "ja",
+     "words": 5400,
+     "minutes": 15,
+     "cover": "drawn"
+    },
+    {
+     "gutenberg": 34013,
+     "title": "血笑記",
+     "author": "アンドレーエフ",
+     "language": "ja",
+     "note": "二葉亭四迷 訳",
+     "words": 48700,
+     "minutes": 120,
+     "cover": "drawn"
+    }
+   ]
+  }
+ ]
+}
